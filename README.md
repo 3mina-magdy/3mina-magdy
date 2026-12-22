@@ -27,4 +27,8 @@ I study cybersecurity and build applications with C#, .NET, Python, and SQL Serv
 
 ## Cyber Security
 
-I'm working on a project to automate repetitive security tasks. My interests include Python scripting and Linux.
+### [Bug Bounty Workflow Toolkit](https://github.com/3mina-magdy/3mina-magdy/tree/main/cyber-security/bug-bounty-workflow-toolkit)
+
+A university project I presented with Youssef Micheal Saad. We used Python, SQLite, and Flask to organize lab findings, track their review status, and generate Markdown reports.
+
+[Read the case study](https://github.com/3mina-magdy/3mina-magdy/tree/main/cyber-security/bug-bounty-workflow-toolkit) · [View the project presentation](https://bug-bounty-workflow-toolkit.deed.page/#overview)
